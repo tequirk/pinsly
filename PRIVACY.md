@@ -56,7 +56,7 @@ The Application stores three things on your device:
 
 * **Your places** — the places you have added and hidden, and the years you added or hid them for. This is your data. It is stored where your device's backups will include it, and it stays until you delete a place or uninstall the Application.
 * **Your preferences** — whether you skipped photo access, and whether you last viewed a single year or all time.
-* **A cache of place names** — the names and approximate locations of places the Application has looked up, stored so that opening the Application again does not have to look the same names up again. Your device may discard this at any time if it needs the space, and the Application will simply fetch them again.
+* **Saved place names** — the names and approximate locations of places the Application has looked up, stored so that opening the Application again does not have to look the same names up again. These are stored where your device's backups will include them, and they stay until you uninstall the Application.
 
 Your photos, and exactly where and when they were taken, are not stored by the Application. They are read from your photo library each time you open it.
 
