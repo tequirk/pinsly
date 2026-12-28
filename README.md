@@ -6,7 +6,7 @@ Users can add places, automatically using their photos if allowed, and share whe
 
 ## Installation
 
-Coming soon to the Apple App Store!
+Download Pinsly from the [Apple App Store](https://apps.apple.com/us/app/pinsly/id6852602139).
 
 ## Usage
 
