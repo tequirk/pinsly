@@ -12,7 +12,9 @@ If you'd rather not, tap "Add places myself" to start with an empty map. You can
 
 ## Viewing Your Year
 
-Once your places are found, they will be displayed on the map, along with how many countries and cities you've been to.
+Once your places are found, they will be displayed on the map, along with how many countries, cities, and states you've been to.
+
+States and provinces are counted for the US, Canada, Mexico, and Australia. Tap a country to see which ones you've been to.
 
 Below the numbers, you can see a list of every place.
 
@@ -26,7 +28,7 @@ You can select every year you were there before adding it.
 
 ## Updating a Place
 
-Tap a place to see the years you were there. Tap a year to turn it on or off, and then tap "Save".
+Tap a place to see it on a map, along with the years you were there. Tap a year to turn it on or off, and then tap "Save".
 
 Years that came from your photos say "From photos", and years you added say "Added". You can delete the years you added by tapping the trash can.
 
@@ -36,10 +38,12 @@ If you don't want a place to count, such as one from a photo a friend sent you, 
 
 This hides the place for the year you're viewing, or for every year if you're viewing "All time". Hidden places are listed below your other places. Tap "Show" to bring one back.
 
+A hidden place doesn't count as somewhere you've been, so your own first trip there will still show up as new.
+
 ## Sharing Your Pins
 
 Tap "Share your pins" to see your year as a set of cards. Swipe to move between them.
 
-You can uncheck a card to leave it out, and choose between full and square cards. Tap the 3 dots in the top left to change the theme, or to hide and reorder places.
+You can uncheck a card to leave it out, and choose between full and square cards. Tap the 3 dots in the top left to change the theme, or to hide and reorder cities, states, and countries.
 
 Once you're ready, tap "Share" to send your cards to another app or save them to your photos.
