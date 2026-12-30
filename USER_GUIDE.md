@@ -14,6 +14,8 @@ If you'd rather not, tap "Add places myself" to start with an empty map. You can
 
 Once your places are found, they will be displayed on the map, along with how many countries, cities, and states you've been to.
 
+Territories, such as Puerto Rico and Guam, are counted along with countries.
+
 States and provinces are counted for the US, Canada, Mexico, and Australia. Tap a country to see which ones you've been to.
 
 Below the numbers, you can see a list of every place.
